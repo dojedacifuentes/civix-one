@@ -1,0 +1,19 @@
+{
+  "name": "Lex Civilis: Núcleo del Acto",
+  "short_name": "Lex Civilis",
+  "description": "App de estudio para Derecho Civil I chileno: Teoría General del Acto Jurídico, artículos de memoria, casos y oral.",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#05070D",
+  "theme_color": "#05070D",
+  "lang": "es-CL",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='192' height='192' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' rx='28' fill='%2305070D'/%3E%3Cpath d='M34 48h124v96H34z' fill='none' stroke='%235ee7ff' stroke-width='6'/%3E%3Cpath d='M54 72h84M54 96h66M54 120h50' stroke='%23ffd166' stroke-width='8' stroke-linecap='square'/%3E%3Ctext x='96' y='166' text-anchor='middle' font-family='monospace' font-size='28' font-weight='800' fill='%237dffb2'%3ELC%3C/text%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
